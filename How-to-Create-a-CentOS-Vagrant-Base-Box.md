@@ -52,7 +52,6 @@ vagrant@vagrant-centos62$ sudo ls
 15. Add vagrant's public key so vagrant user can ssh without password. From vagrant user's shell on vm:
 ```
 vagrant@vagrant-centos62$ mkdir .ssh
-vagrant@vagrant-centos62$ curl -k https://raw.github.com/mitchellh/vagrant/master/keys/vagrant.pub > .ssh/authorized_keys
 vagrant@vagrant-centos62$ chmod 0700 .ssh
 vagrant@vagrant-centos62$ chmod 0600 .ssh/authorized_keys
 ```
